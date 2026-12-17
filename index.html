@@ -1,76 +1,57 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ilha Cajuzinho - Animal Crossing</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ilha Cajuzinho - Animal Crossing</title>
+<style>
+body{background:#FFF7F9;color:#7A4A5E;font-family:'Trebuchet MS',sans-serif;margin:0}
+main{max-width:900px;margin:0 auto;padding:20px}
+h2{display:inline-block;background:#F4A6C1;color:white;padding:8px 24px;border-radius:30px;margin:40px 0 20px}
+.ceu{background:linear-gradient(#FCDCE8,#FFF0F5);padding:70px 20px 50px;text-align:center}
+.placa{display:inline-block;background:#F9C5D5;color:white;padding:24px 40px;border-radius:40% 60% 55% 45% / 55% 45% 60% 40%;border:5px solid #F4A6C1}
+.moradores{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px;text-align:center}
+.rosto{width:110px;height:110px;margin:0 auto 8px;border-radius:50%;background:white;border:5px solid #F9C5D5;font-size:60px;display:flex;align-items:center;justify-content:center}
+.fala{background:white;border-radius:20px;padding:10px;margin-top:14px;box-shadow:0 3px 0 #F9DCE7}
+.mapa{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;background:#F9C5D5;border:14px solid #F9C5D5;border-radius:40px}
+.mapa span{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:2rem;background:#FDE7EF;border-radius:10px}
+details{background:white;border-radius:18px;padding:14px 20px;margin-bottom:12px}
+footer{background:#F9C5D5;color:white;text-align:center;padding:24px;margin-top:40px;border-radius:40px 40px 0 0}
+</style>
 </head>
 <body>
-
-  <header class="ceu">
-    <div class="placa">
-      <h1>🍃 Ilha Cajuzinho</h1>
-      <p>Representante: Petronilo · Fruta nativa: 🍑</p>
-    </div>
-  </header>
-
-  <main>
-    <section>
-      <h2>Moradores</h2>
-      <div class="moradores">
-        <div class="morador">
-          <div class="rosto" title="Esquilo animado">🐿️</div>
-          <h3>Castanha</h3>
-          <p class="fala">Bom dia, vizinho!</p>
-        </div>
-        <div class="morador">
-          <div class="rosto" title="Gato preguiçoso">🐱</div>
-          <h3>Soneca</h3>
-          <p class="fala">Hora do cochilo...</p>
-        </div>
-        <div class="morador">
-          <div class="rosto" title="Sapo esportista">🐸</div>
-          <h3>Pulinho</h3>
-          <p class="fala">Bora correr!</p>
-        </div>
-        <div class="morador">
-          <div class="rosto" title="Coelha fofa">🐰</div>
-          <h3>Algodão</h3>
-          <p class="fala">Amei sua roupa!</p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Mapa da ilha</h2>
-      <div class="mapa">
-        <span>🌴</span><span>🌳</span><span>🌸</span><span>🏠</span><span>🌳</span><span>🌴</span>
-        <span>🌳</span><span>🍑</span><span>🏛️</span><span>🌷</span><span>🍑</span><span>🌳</span>
-        <span>🌸</span><span>🏠</span><span>⛲</span><span>🏪</span><span>🏠</span><span>🌼</span>
-        <span>🌴</span><span>🌳</span><span>🌷</span><span>🌳</span><span>🌸</span><span>🌴</span>
-      </div>
-    </section>
-
-    <section>
-      <h2>Perguntas frequentes</h2>
-      <details>
-        <summary>Qual a melhor hora para visitar?</summary>
-        <p>Às 17h, quando o céu fica laranja e o Soneca acorda.</p>
-      </details>
-      <details>
-        <summary>Onde pescar peixes raros?</summary>
-        <p>Na foz do rio, perto das palmeiras do sul.</p>
-      </details>
-      <details>
-        <summary>Posso trocar frutas?</summary>
-        <p>Claro! Traga maçãs e leve pêssegos. 🍎↔️🍑</p>
-      </details>
-    </section>
-  </main>
-
-  <footer>
-    <p>Ilha fictícia · Animal Crossing é marca da Nintendo</p>
-  </footer>
+<header class="ceu">
+<div class="placa">
+<h1>🍃 Ilha Cajuzinho</h1>
+<p>Representante: Petronilo · Fruta nativa: 🍑</p>
+</div>
+</header>
+<main>
+<section>
+<h2>Moradores</h2>
+<div class="moradores">
+<div class="morador"><div class="rosto">🐿️</div><h3>Castanha</h3><p class="fala">Bom dia, vizinho!</p></div>
+<div class="morador"><div class="rosto">🐱</div><h3>Soneca</h3><p class="fala">Hora do cochilo...</p></div>
+<div class="morador"><div class="rosto">🐸</div><h3>Pulinho</h3><p class="fala">Bora correr!</p></div>
+<div class="morador"><div class="rosto">🐰</div><h3>Algodão</h3><p class="fala">Amei sua roupa!</p></div>
+</div>
+</section>
+<section>
+<h2>Mapa da ilha</h2>
+<div class="mapa">
+<span>🌴</span><span>🌳</span><span>🌸</span><span>🏠</span><span>🌳</span><span>🌴</span>
+<span>🌳</span><span>🍑</span><span>🏛️</span><span>🌷</span><span>🍑</span><span>🌳</span>
+<span>🌸</span><span>🏠</span><span>⛲</span><span>🏪</span><span>🏠</span><span>🌼</span>
+<span>🌴</span><span>🌳</span><span>🌷</span><span>🌳</span><span>🌸</span><span>🌴</span>
+</div>
+</section>
+<section>
+<h2>Perguntas frequentes</h2>
+<details><summary>Qual a melhor hora para visitar?</summary><p>Às 17h, quando o céu fica laranja e o Soneca acorda.</p></details>
+<details><summary>Onde pescar peixes raros?</summary><p>Na foz do rio, perto das palmeiras do sul.</p></details>
+<details><summary>Posso trocar frutas?</summary><p>Claro! Traga maçãs e leve pêssegos. 🍎↔️🍑</p></details>
+</section>
+</main>
+<footer><p>Ilha fictícia · Animal Crossing é marca da Nintendo</p></footer>
 </body>
 </html>
