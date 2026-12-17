@@ -1,0 +1,12 @@
+body{background:#FFF7F9;color:#7A4A5E;font-family:'Trebuchet MS',sans-serif;margin:0}
+main{max-width:900px;margin:0 auto;padding:20px}
+h2{display:inline-block;background:#F4A6C1;color:white;padding:8px 24px;border-radius:30px;margin:40px 0 20px}
+.ceu{background:linear-gradient(#FCDCE8,#FFF0F5);padding:70px 20px 50px;text-align:center}
+.placa{display:inline-block;background:#F9C5D5;color:white;padding:24px 40px;border-radius:40% 60% 55% 45% / 55% 45% 60% 40%;border:5px solid #F4A6C1}
+.moradores{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px;text-align:center}
+.rosto{width:110px;height:110px;margin:0 auto 8px;border-radius:50%;background:white;border:5px solid #F9C5D5;font-size:60px;display:flex;align-items:center;justify-content:center}
+.fala{background:white;border-radius:20px;padding:10px;margin-top:14px;box-shadow:0 3px 0 #F9DCE7}
+.mapa{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;background:#F9C5D5;border:14px solid #F9C5D5;border-radius:40px}
+.mapa span{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:2rem;background:#FDE7EF;border-radius:10px}
+details{background:white;border-radius:18px;padding:14px 20px;margin-bottom:12px}
+footer{background:#F9C5D5;color:white;text-align:center;padding:24px;margin-top:40px;border-radius:40px 40px 0 0}
